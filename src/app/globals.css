@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ensure the app takes up the full screen natively */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
